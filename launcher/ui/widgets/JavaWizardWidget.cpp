@@ -145,7 +145,7 @@ void JavaWizardWidget::setupUi()
 
     m_autodetectJavaCheckBox = new QCheckBox(m_autoJavaGroupBox);
     m_autodetectJavaCheckBox->setObjectName("autodetectJavaCheckBox");
-    m_autodetectJavaCheckBox->setChecked(true);
+    m_autodetectJavaCheckBox->setChecked(false);
     m_verticalJavaLayout->addWidget(m_autodetectJavaCheckBox);
 
     if (BuildConfig.JAVA_DOWNLOADER_ENABLED) {
@@ -200,7 +200,7 @@ void JavaWizardWidget::initialize()
     m_permGenSpinBox->setValue(static_cast<int>(m_observedPermGenMemory));
     updateThresholds();
     if (BuildConfig.JAVA_DOWNLOADER_ENABLED) {
-        m_autodownloadCheckBox->setChecked(true);
+        m_autodownloadCheckBox->setChecked(false);
     }
 }
 
