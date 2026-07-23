@@ -814,7 +814,7 @@ Application::Application(int& argc, char** argv) : QApplication(argc, argv)
         m_settings->registerSetting("ModUpdateReleaseTypes", "[]");
 
         // Missing Yggdrasil agent behavior
-        m_settings->registerSetting("MissingYggdrasilAgentBehavior", (int)MissingYggdrasilAgentBehavior::Ask);
+        m_settings->registerSetting("MissingYggdrasilAgentBehavior", (int)MissingYggdrasilAgentBehavior::InstallLoki);
 
         // Yggdrasil agent options
         m_settings->registerSetting("YggdrasilAgentAutoUpdate", false);
