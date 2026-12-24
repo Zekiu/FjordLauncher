@@ -94,15 +94,16 @@ jobs:
             FjordLauncher-Linux-x86_64.AppImage.zsync
             FjordLauncher-Linux-aarch64.AppImage
             FjordLauncher-Linux-aarch64.AppImage.zsync
-            FjordLauncher-Linux-Qt6-Portable-${{ env.VERSION }}.tar.gz
-            FjordLauncher-Linux-aarch64-Qt6-Portable-${{ env.VERSION }}.tar.gz
-            FjordLauncher-Windows-MinGW-w64-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MinGW-w64-Portable-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MinGW-w64-Setup-${{ env.VERSION }}.exe
-            FjordLauncher-Windows-MSVC-arm64-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MSVC-arm64-Portable-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MSVC-arm64-Setup-${{ env.VERSION }}.exe
-            FjordLauncher-Windows-MSVC-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MSVC-Portable-${{ env.VERSION }}.zip
-            FjordLauncher-Windows-MSVC-Setup-${{ env.VERSION }}.exe
-            FjordLauncher-${{ env.VERSION }}.tar.gz
+            FjordLauncher-Linux-Qt6-Portable.tar.gz
+            FjordLauncher-Linux-aarch64-Qt6-Portable.tar.gz
+            FjordLauncher-Windows-MinGW-w64.zip
+            FjordLauncher-Windows-MinGW-w64-Portable.zip
+            FjordLauncher-Windows-MinGW-w64-Setup.exe
+            FjordLauncher-Windows-MSVC-arm64.zip
+            FjordLauncher-Windows-MSVC-arm64-Portable.zip
+            FjordLauncher-Windows-MSVC-arm64-Setup.exe
+            FjordLauncher-Windows-MSVC.zip
+            FjordLauncher-Windows-MSVC-Portable.zip
+            FjordLauncher-Windows-MSVC-Setup.exe
+            FjordLauncher.tar.gz
+      
